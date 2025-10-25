@@ -1,0 +1,45 @@
+{
+  "tareas": [
+    {
+      "id": 6,
+      "descripcion": "aprender go",
+      "estado": 2,
+      "fecha_creacion": "2025-10-11T08:21:23.8945134-04:00",
+      "fecha_modificacion": "2025-10-11T08:24:25.2160247-04:00",
+      "categoria": "uni"
+    },
+    {
+      "id": 1,
+      "descripcion": "terminar el gestor de tareas",
+      "estado": 1,
+      "fecha_creacion": "2025-10-11T03:06:26.6775442-04:00",
+      "fecha_modificacion": "2025-10-11T07:59:54.1059814-04:00",
+      "categoria": "universidad"
+    },
+    {
+      "id": 2,
+      "descripcion": "hacer cafe",
+      "estado": 1,
+      "fecha_creacion": "2025-10-11T03:07:34.9648595-04:00",
+      "fecha_modificacion": "2025-10-11T03:07:49.8151934-04:00",
+      "categoria": "General"
+    },
+    {
+      "id": 3,
+      "descripcion": "Que corrijan el gestor",
+      "estado": 0,
+      "fecha_creacion": "2025-10-11T08:00:32.1996931-04:00",
+      "fecha_modificacion": "2025-10-11T08:00:32.1996931-04:00",
+      "categoria": "evaluaciones"
+    },
+    {
+      "id": 4,
+      "descripcion": "Hacer pruebas unitarias del gestor",
+      "estado": 1,
+      "fecha_creacion": "2025-10-11T08:01:34.9686072-04:00",
+      "fecha_modificacion": "2025-10-11T08:24:04.1373714-04:00",
+      "categoria": "pruebas"
+    }
+  ],
+  "next_id": 7
+}
